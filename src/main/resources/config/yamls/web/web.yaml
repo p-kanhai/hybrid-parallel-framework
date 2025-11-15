@@ -1,0 +1,21 @@
+applications:
+  automationPracticeApp:
+    qa:
+      url: "https://testautomationpractice.blogspot.com/"
+      username:
+      password:
+
+    prod:
+      url: "https://testautomationpractice.blogspot.com/"
+      username:
+      password:
+  automation2PracticeApp:
+    qa:
+      url: "https://testautomationpractice.blogspot.com/"
+      username:
+      password:
+
+    prod:
+      url: "https://testautomationpractice.blogspot.com/"
+      username:
+      password:

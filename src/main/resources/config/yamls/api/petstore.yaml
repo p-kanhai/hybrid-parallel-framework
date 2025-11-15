@@ -1,0 +1,11 @@
+env: qa
+baseUri: "https://petstore.swagger.io"
+apis:
+  getStoreInventory:
+    endpoint: "/store/inventory"
+    method: "GET"
+
+  createStoreOrder:
+    endpoint: "/v2/store/order"
+    method: "POST"
+
